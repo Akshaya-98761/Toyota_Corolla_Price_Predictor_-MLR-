@@ -15,11 +15,12 @@ This project builds a Multiple Linear Regression (MLR) model to predict the sell
 4. **Model & Evaluation:** Trained `LinearRegression` and evaluated performance using R² Score, RMSE, and MAE.
 
 ## How to Run
-```bash
 pip install -r requirements.txt
 jupyter notebook DS_Assignment_7_MLR.ipynb
 ## screen shots
+
 ### toyoto_corollo_prediction tab
+
 <img width="921" height="455" alt="Screenshot 2026-12-14 133309" src="https://github.com/user-attachments/assets/279d0f9c-b31d-4e76-bca3-624d56061f1d" />
 <img width="918" height="446" alt="Screenshot 2026-12-14 133342" src="https://github.com/user-attachments/assets/219f00d2-008a-4059-b540-5f49d56357fe" />
 
