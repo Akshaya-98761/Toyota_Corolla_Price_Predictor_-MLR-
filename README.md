@@ -1,5 +1,6 @@
 # DS Assignment 7: Multiple Linear Regression (Toyota Corolla)
-
+## Live Web App
+- **Streamlit App URL:** [https://toyota-corolla-price-prediction-tab.streamlit.app](https://toyoto-corollo-price-prediction-tab.streamlit.app/)
 ## Overview
 This project builds a Multiple Linear Regression (MLR) model to predict the selling price of used Toyota Corolla cars based on features like age, kilometers driven, fuel type, horsepower, and weight.
 
